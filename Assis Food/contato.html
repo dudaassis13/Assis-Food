@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assis Food | Contato</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Assis Food</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="galeria.html">Galeria</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contato e reservas</h2>
+    <p>Quer fazer uma reserva ou tirar uma dúvida? Deixe uma mensagem aqui.</p>
+    <button id="botao-horario" type="button" aria-controls="horario-funcionamento" aria-expanded="false">Ver horário de funcionamento</button>
+    <p id="horario-funcionamento" hidden>Segunda a sábado, das 18:00 às 00:00.</p>
+    <form id="form-contato" novalidate>
+      <label for="nome">Nome:</label>
+      <input id="nome" name="nome" type="text" required>
+
+      <label for="email">E-mail:</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="telefone">Telefone:</label>
+      <input id="telefone" name="telefone" type="tel" required>
+
+      <label for="assunto">Assunto:</label>
+      <select id="assunto" name="assunto" required>
+        <option value="">Selecione</option>
+        <option value="reserva">Reserva</option>
+        <option value="duvida">Dúvida</option>
+        <option value="outro">Outro</option>
+      </select>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+      <button type="submit">Enviar</button>
+      <p id="confirmacao" aria-live="polite"></p>
+    </form>
+    <p>Este formulário é só uma demonstração: a mensagem não é enviada de verdade.</p>
+    <p><strong>Endereço:</strong><br>
+      Av. Presidente Carlos Luz, 220 – Caiçaras / Alto Caiçaras,<br>
+      Belo Horizonte – MG, 31230-010
+    </p>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Presidente%20Carlos%20Luz%2C%20220%20%E2%80%93%20Cai%C3%A7aras%20%2F%20Alto%20Cai%C3%A7aras%2C%20Belo%20Horizonte%20%E2%80%93%20MG%2C%2031230-010" target="_blank" rel="noopener noreferrer">Ver endereço no Google Maps</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Assis Food.</p>
+  </footer>
+</body>
+</html>
